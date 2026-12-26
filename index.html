@@ -45,7 +45,7 @@
 <body>
 <main>
 <h1>Taiwan Railway Timetables Privacy Policy</h1>
-<p class="updated">Last updated: December 23, 2026</p>
+<p class="updated">Last updated: December 24, 2026</p>
 <p class="lang">This is the English version. The <a href="https://twrailway.app/ios/privacy">Traditional Chinese version (繁體中文)</a> is the original; if the two differ, the Chinese version prevails.</p>
 
 <p>Taiwan Railway Timetables (鐵道時刻) for iOS and iPadOS (the “Service”) is provided under the DinLab brand (“we”, “us”). This policy explains how we collect, process, use and protect data when you use the app, its widgets, Live Activities, Siri and App Intents, Shortcuts, the services we operate under the twrailway.app domain, and the related backend services. The legal name and contact details of the data collector are listed in the “Contact Us” section.</p>
@@ -70,7 +70,7 @@
 
 <h3>2.3 Usage and analytics</h3>
 <p>The Service uses Google Analytics for Firebase to understand how features are used and to improve the Service. This may involve the Firebase installation ID, session or similar identifiers, device type, operating system, app version, language, country or approximate region, time of use, app launches, screens and sessions, interactions and technical events.</p>
-<p>Analytics data is used only to understand and improve the Service and is not given to advertising services for ad targeting. The ads in the Service are provided by Google AdMob, as described in section 2.10.</p>
+<p>For the data the Google Mobile Ads SDK processes for advertising, and why, see “Advertising and tracking choices” below.</p>
 
 <h3>2.4 Crash and diagnostic data</h3>
 <p>The Service uses Firebase Crashlytics, which may process crash stack traces, error messages, related app state, device model, operating system, app version, installation identifiers and other diagnostic information, so that we can analyze and fix errors.</p>
@@ -85,7 +85,7 @@
 <p>Depending on the feature, the iOS app may go through our backend or connect directly to TDX or other transport data services. Our backend may use IP addresses for rate limiting and security protection; our cloud providers’ access logs may retain related information according to their defaults or our settings.</p>
 
 <h3>2.7 One-time purchases and subscriptions</h3>
-<p>The existing station widget entitlement can be obtained through a one-time in-app purchase on the Apple App Store. The Service also offers an auto-renewable subscription (Pro) that unlocks the ongoing premium features listed on the purchase screen, such as Live Activities, Siri integration and the removal of ads. Payment methods, billing and transactions are handled by Apple; we never receive full credit card or bank account details.</p>
+<p>The existing station widget entitlement can be obtained through a one-time in-app purchase on the Apple App Store. The Service also offers an auto-renewable subscription (Pro) that unlocks the ongoing premium features listed on the purchase screen, such as Live Activities and Siri integration. Payment methods, billing and transactions are handled by Apple; we never receive full credit card or bank account details.</p>
 <p>To confirm, renew, revoke and restore entitlements, Apple StoreKit may provide the app with product identifiers, transaction identifiers, purchase and expiry times, subscription status, revocation status and app identifiers. As currently implemented, entitlement status is stored on your device or in an iOS App Group and is not sent to our backend.</p>
 <p>If the subscription moves to server-side transaction verification or App Store Server Notifications, we will update this policy before doing so, describing the fields sent, the purposes and the retention period. Apple handles transaction data under its own policies.</p>
 
@@ -98,27 +98,20 @@
 <p>Through App Intents, the Service makes features such as looking up timetables, choosing stations and managing trips available to Siri, Apple Intelligence, Spotlight, Shortcuts and other Apple system experiences. When you use them, Apple may process your voice, transcribed text, shortcut settings, interactions and device information under its own policies. The Service receives the structured parameters needed to complete the action, such as origin and destination stations, date, time or train number, and may send them to our backend or transport data services just as with a lookup made inside the app.</p>
 <p>Whether suggestions appear, shortcuts are kept or personalized Siri features are used is controlled by your Apple device and account settings. Unless you separately enable it, we do not receive the raw audio Siri processes.</p>
 
-<h3>2.10 Advertising (Google AdMob)</h3>
-<p>If you do not subscribe to Pro, you will see ads at the bottom of the search screen, between trains on a timetable, and at the end of a train’s stop list. None of them is shown full screen or as a pop-up. The ads are provided by Google AdMob, and Google may collect the following through its SDK:</p>
-<ul>
-  <li><strong>Device identifiers:</strong> the Identifier for Advertisers (IDFA), only if you allow tracking when the system asks, and the Identifier for Vendors (IDFV).</li>
-  <li><strong>IP address:</strong> which may be used to estimate your general region. Precise GPS location is never used for ads.</li>
-  <li><strong>Device information:</strong> such as device model, operating system version and language settings.</li>
-  <li><strong>Ad interaction and diagnostic data:</strong> such as ad impressions, clicks and ad loading performance.</li>
-</ul>
-<p><strong>Tracking permission.</strong> The app asks, through Apple’s App Tracking Transparency, whether you allow tracking. If you do not, you will still see ads, but they will not be personalized to your interests.</p>
-<p><strong>Consent in Europe.</strong> Users in the European Economic Area, the United Kingdom or Switzerland first see Google’s consent message, where they can consent, decline or manage each purpose individually. If you decline, only non-personalized ads are shown.</p>
-<p><strong>Pro subscription.</strong> With Pro, the app loads no ads and sends no ad requests to AdMob.</p>
+<h3 id="advertising">2.10 Advertising and tracking choices</h3>
+<p>In versions with ads enabled, users with the Pro ad-free entitlement see no ads in the app. For everyone else, the app updates their consent status through Google’s User Messaging Platform (UMP) and shows a consent form when required. The app requests ads from Google AdMob only once UMP determines that ads may be requested. When the app requests an ad from AdMob, the Google Mobile Ads SDK may, depending on the app’s settings, your location and your privacy choices, automatically collect or receive your IP address, approximate location (such as a region estimated from your IP address), device identifiers, interactions such as ad impressions and clicks, other app interactions, and crash and performance diagnostics. Google and the advertising partners involved in serving or measuring ads may use this data to show ads, measure ad performance, limit how often the same ad is shown, detect invalid traffic and diagnose problems with the ad service.</p>
+<p>If you have not yet decided whether to allow tracking, the app asks the system for tracking authorization (App Tracking Transparency) after the consent flow above. If you allow it, Google may combine your interactions in this app with data from other companies’ apps or websites for personalized advertising and measurement. Only with this permission can the app access Apple’s Identifier for Advertisers (IDFA) or track across apps and websites on the basis of that authorization. Where the law or the ad service’s rules require separate consent, we provide the applicable consent options.</p>
+<p>You can change tracking permission in iOS or iPadOS under Settings &gt; Privacy &amp; Security &gt; Tracking. If Google requires privacy options to be offered, you can also manage or withdraw ad-related consent in the app under More &gt; Ad Privacy Settings. After declining or withdrawing tracking permission, you can still look up timetables, fares and live information, and you may see non-personalized ads depending on your region and privacy choices. Such ads may still process the data needed for delivery and fraud prevention, such as your IP address and ad interaction records.</p>
 
 <h2>3. Purposes of Processing</h2>
-<p>We process data only to the extent needed to provide and improve the Service, for the following purposes:</p>
+<p>We process data to the extent needed to provide, operate and improve the Service, for the following purposes:</p>
 <ul>
   <li>providing train timetables, live status, fares, stations, widgets and nearest-station features;</li>
   <li>providing Live Activities, Siri and App Intents, Shortcuts and integration with Apple system interfaces;</li>
   <li>storing on-device preferences, search history, widget settings and purchase or subscription entitlements;</li>
   <li>sending notices about the Service, new versions or maintenance;</li>
-  <li>showing ads so the Service can stay free, and, to the extent you consent, personalizing ads and measuring their performance;</li>
   <li>analyzing feature use and improving the interface and stability;</li>
+  <li>showing ads, measuring their performance, managing how often they are shown and preventing ad fraud;</li>
   <li>detecting, preventing and investigating abuse, fraud, abnormal traffic and security incidents;</li>
   <li>complying with legal obligations, handling disputes and protecting legitimate rights.</li>
 </ul>
@@ -131,35 +124,35 @@
   <li><strong>Backend cache:</strong> trip, fare and route results obtained through our backend may be cached briefly by lookup conditions and are deleted when they expire or when the service instance ends or is retired.</li>
   <li><strong>Monitoring and security logs:</strong> kept as long as needed for security, debugging and our cloud providers’ settings, then deleted or de-identified once the purpose ends or any legal or contractual retention period expires.</li>
   <li><strong>Firebase:</strong> retained by Google according to each product and our console settings. For example, Google currently states that Crashlytics crash stack traces and related identifiers are generally kept for 90 days; Google may update its retention policies.</li>
-  <li><strong>Advertising data:</strong> processed and retained by Google under its own privacy policy. We never receive advertising data that identifies you personally; we see only aggregated statistics in the AdMob console.</li>
+  <li><strong>Advertising data:</strong> retained by Google and the partners involved in serving or measuring ads according to their policies, purposes and applicable law. Google deletes or de-identifies such data depending on its type and purpose; see “Third-Party Services” below.</li>
   <li><strong>App Store transaction data:</strong> handled by Apple under applicable law, the Apple Media Services Terms and Conditions, and its retention policies.</li>
 </ul>
 
 <h3>Regions</h3>
-<p>Data may be processed in Taiwan and in the countries or regions where Apple, Google, Google Cloud, TDX or other service providers operate facilities, including the United States. Some providers run global infrastructure, so data may be transferred across borders. We take reasonable safeguards in line with applicable laws and contracts.</p>
+<p>Data may be processed in Taiwan and in the countries or regions where Apple, Google, Google Cloud, TDX or other service providers operate facilities. Some providers run global infrastructure, so data may be transferred across borders. We take reasonable safeguards in line with applicable laws and contracts.</p>
 
 <h3>Recipients</h3>
 <ul>
   <li>us, and authorized operations staff with a genuine business need;</li>
-  <li>Apple Inc. and its affiliates (App Store, StoreKit, APNs, Core Location, ActivityKit, App Tracking Transparency, Siri, Apple Intelligence, Spotlight, Shortcuts and related operating system services);</li>
-  <li>Google LLC and its affiliates (Firebase, Google Analytics, Google AdMob, the User Messaging Platform and Google Cloud), and, to the extent you consent, the advertising partners Google works with to serve ads;</li>
+  <li>Apple Inc. and its affiliates (App Store, StoreKit, APNs, Core Location, ActivityKit, Siri, Apple Intelligence, Spotlight, Shortcuts and related operating system services);</li>
+  <li>Google LLC and its affiliates (Firebase, Google Analytics, Google Cloud and AdMob), and the partners involved in serving or measuring ads;</li>
   <li>the Ministry of Transportation and Communications’ TDX, Taiwan Railway Corporation, Ltd. and services necessary to provide the related transport data;</li>
   <li>service providers that help with hosting, transmission, monitoring or security protection;</li>
   <li>courts, authorities or law enforcement agencies legally entitled to request data;</li>
   <li>a successor in a merger, reorganization or transfer of operations, which must continue to handle data under this policy and applicable law.</li>
 </ul>
-<p>We do not sell your personal data and do not provide it to data brokers. Personalized advertising takes place only through Google AdMob, only to the extent you allow tracking or give consent, and we do not hand any personal data to advertisers ourselves.</p>
+<p>We do not sell your personal data. Data collection, sharing and use involved in the ad service are handled according to the “Advertising and tracking choices” section of this policy and your privacy choices.</p>
 
 <h3>Methods</h3>
-<p>Data is processed by automated electronic means for transmission, storage, caching, analysis, verification, diagnostics, notifications and ad delivery, with manual review where necessary.</p>
+<p>Data is processed by automated electronic means for transmission, storage, caching, analysis, verification, diagnostics and notifications, with manual review where necessary.</p>
 
 <h2>5. Third-Party Services</h2>
 <ul>
   <li><a href="https://www.apple.com/legal/privacy/" rel="noreferrer">Apple Privacy Policy</a></li>
   <li><a href="https://www.apple.com/legal/internet-services/itunes/" rel="noreferrer">Apple Media Services Terms and Conditions</a></li>
   <li><a href="https://policies.google.com/privacy" rel="noreferrer">Google Privacy Policy</a></li>
-  <li><a href="https://policies.google.com/technologies/partner-sites" rel="noreferrer">How Google uses information from sites or apps that use its services</a></li>
-  <li><a href="https://myadcenter.google.com/" rel="noreferrer">Google My Ad Center</a></li>
+  <li><a href="https://policies.google.com/technologies/partner-sites" rel="noreferrer">How Google uses data from partner apps</a></li>
+  <li><a href="https://policies.google.com/technologies/retention" rel="noreferrer">How Google retains data</a></li>
   <li><a href="https://firebase.google.com/support/privacy/" rel="noreferrer">Firebase Privacy and Security</a></li>
   <li><a href="https://tdx.transportdata.tw/" rel="noreferrer">MOTC Transport Data eXchange (TDX)</a></li>
   <li><a href="https://www.railway.gov.tw/" rel="noreferrer">Taiwan Railway Corporation, Ltd.</a></li>
@@ -170,9 +163,6 @@
 <p>You can also:</p>
 <ul>
   <li>withdraw location, notification, Siri and search permissions or turn off suggestions in iOS or iPadOS Settings;</li>
-  <li>turn off tracking for the app at any time in Settings &gt; Privacy &amp; Security &gt; Tracking;</li>
-  <li>if you are in the European Economic Area, the United Kingdom or Switzerland, reopen Google’s consent message and change your choices in the app under More &gt; Ad Privacy Settings;</li>
-  <li>subscribe to Pro to remove all ads;</li>
   <li>end a Live Activity, or remove widgets, shortcuts and Lock Screen settings;</li>
   <li>cancel a subscription from your Apple Account’s subscription settings;</li>
   <li>delete search history or saved items in the app;</li>
@@ -182,13 +172,13 @@
 <p>The Service has no account system, so there is no Service account to delete. Some diagnostic data is kept only with rotating identifiers or in de-identified form; if we cannot reasonably verify or locate specific data, we may be unable to fulfil an access or deletion request for that item, but we will explain the outcome. Data that must be kept by law, or to establish, exercise or defend legal claims, is not subject to immediate deletion.</p>
 
 <h2>7. If You Do Not Provide Data</h2>
-<p>Declining location access means the nearest station cannot be found automatically, though you can still choose stations by hand. Turning off notifications means you will not receive push notices. Not using Live Activities or Siri and Shortcuts does not affect the main timetable lookups in the app. Not allowing tracking, or declining consent, means ads are not personalized, but you will still see them. Without a purchase or subscription, the paid features listed on the purchase screen are unavailable. Refusing necessary network or lookup data may stop online timetables, live information or fares from working.</p>
+<p>Declining location access means the nearest station cannot be found automatically, though you can still choose stations by hand. Turning off notifications means you will not receive push notices. Not using Live Activities or Siri and Shortcuts does not affect the main timetable lookups in the app. Without a purchase or subscription, the paid features listed on the purchase screen are unavailable. Refusing necessary network or lookup data may stop online timetables, live information or fares from working.</p>
 
 <h2>8. Data Security</h2>
 <p>We take technical and organizational measures proportionate to the risk, including HTTPS transport, access control, management of sensitive information, necessary request protection, and avoiding logging credentials or full upstream responses in app logs. No system can guarantee absolute security; if a data incident occurs that must be reported by law, we will handle it as applicable law requires.</p>
 
 <h2>9. Children and Minors</h2>
-<p>The Service provides general transport information, is not directed primarily at children, and does not knowingly collect children’s names or contact details. The ad service is not configured for child-directed ads. If a parent or legal guardian believes a child has provided personal data without proper consent, please contact us.</p>
+<p>The Service provides general transport information, is not directed primarily at children, and does not knowingly collect children’s names or contact details. If a parent or legal guardian believes a child has provided personal data without proper consent, please contact us.</p>
 
 <h2>10. Changes to This Policy</h2>
 <p>We may revise this policy because of changes to features, providers or law, and will update the date at the top of the page. If a change materially affects your rights, we will let you know through an in-app notice, a push notification or other reasonable means.</p>
